@@ -2023,10 +2023,10 @@ img {
   position: fixed;
   right: 28px;
   bottom: 28px;
-  z-index: 800;
-  display: flex;
+  z-index: 900;
+  display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
   min-height: 58px;
   padding: 0 19px;
   border: none;
