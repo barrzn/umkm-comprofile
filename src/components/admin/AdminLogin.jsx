@@ -1,4 +1,3 @@
-
 import { useState } from 'react';
 
 const API_URL = import.meta.env.VITE_API_URL || '/api';
@@ -16,7 +15,7 @@ function AdminLogin({ onLogin }) {
     setErrorMessage('');
 
     try {
-      const response = await fetch('${API_URL}/admin/login', {
+      const response = await fetch(`${API_URL}/admin/login`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -128,6 +127,5 @@ function AdminLogin({ onLogin }) {
     </main>
   );
 }
-
 
 export default AdminLogin;
