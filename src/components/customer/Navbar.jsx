@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import { gsap, prefersReducedMotion } from "../../utils/gsapConfig";
-import logo from "../../assets/logo.svg";
 
 function Navbar({ cartItemCount, onOpenCart }) {
   const headerRef = useRef(null);
